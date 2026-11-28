@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WorkConnect AI — India's AI-Powered Recruitment Platform</title>
+<title>KARMA SETU — India's AI-Powered Recruitment Platform</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <style>
 :root{
-  --blue:#0B5FFF; --blue-dark:#0A4BD6; --blue-light:#EAF1FF; --navy:#0F1B2E;
-  --bg:#F6F8FC; --card:#FFFFFF; --text:#0F1B2E; --muted:#64748B; --border:#E2E8F0;
-  --green:#16A34A; --amber:#F59E0B; --red:#EF4444; --radius:16px;
+  --blue:#245FC5; --blue-dark:#19499C; --blue-light:#EAF0FB; --navy:#292F35;
+  --bg:#F2F3F2; --card:#FFFFFF; --text:#292F35; --muted:#626D72; --border:#DCE1DF;
+  --green:#20764E; --orange:#D96820; --amber:#D96820; --red:#EF4444; --radius:16px;
 }
-[data-theme="dark"]{ --bg:#0B1220; --card:#131E33; --text:#E6EDF7; --muted:#94A3B8; --border:#1E2F4D; --blue-light:#162A4D; --navy:#E6EDF7; }
+[data-theme="dark"]{ --bg:#191E21; --card:#242B2E; --text:#EDF1EF; --muted:#AFBBB6; --border:#3A4543; --blue:#82ADFA; --blue-dark:#A4C4FF; --blue-light:#293B51; --green:#7BD4A5; --orange:#FFA56F; --amber:#FFA56F; --navy:#EDF1EF; }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
 a{color:inherit;text-decoration:none}
@@ -22,7 +22,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .topbar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
 .topbar-inner{max-width:1280px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
-.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#0B5FFF,#00B4DB);display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#20764E,#245FC5);display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px}
 .logo span em{font-style:normal;color:var(--blue)}
 .nav-links{display:flex;gap:6px;align-items:center}
 .nav-links button{background:transparent;padding:8px 14px;border-radius:99px;font-weight:600;color:var(--muted);font-size:14px}
@@ -39,7 +39,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .hero{max-width:1280px;margin:0 auto;padding:48px 20px 24px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.nav-links{display:none}}
 .hero h1{font-size:clamp(32px,5vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:900}
-.hero h1 span{background:linear-gradient(90deg,#0B5FFF,#00B4DB);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 span{background:linear-gradient(90deg,#20764E,#245FC5);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .hero p{color:var(--muted);font-size:17px;margin:16px 0 24px;max-width:560px}
 .search-box{background:var(--card);border:1px solid var(--border);border-radius:99px;padding:6px;display:flex;gap:6px;box-shadow:0 8px 30px rgba(11,95,255,.08)}
 .search-box input{flex:1;border:none;outline:none;background:transparent;padding:10px 14px;color:var(--text);min-width:0}
@@ -55,7 +55,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .score{margin-left:auto;text-align:right}
 .score b{font-size:18px;color:var(--blue)}
 .progress{height:6px;background:var(--border);border-radius:99px;overflow:hidden;margin-top:4px;width:90px}
-.progress i{display:block;height:100%;background:linear-gradient(90deg,#0B5FFF,#00B4DB);border-radius:99px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,#20764E,#245FC5);border-radius:99px}
 /* Sections */
 .section{max-width:1280px;margin:0 auto;padding:28px 20px}
 .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
@@ -122,7 +122,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .pin.urgent .pin-dot{background:var(--red)}
 .pin-label{background:var(--card);border:1px solid var(--border);padding:3px 8px;border-radius:99px;font-size:11px;font-weight:700;margin-top:4px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.08)}
 /* AI */
-.ai-panel{background:linear-gradient(135deg,#0B5FFF,#7C3AED);color:#fff;border-radius:20px;padding:20px}
+.ai-panel{background:linear-gradient(135deg,#205E45,#245FC5);color:#fff;border-radius:20px;padding:20px}
 .ai-panel p{opacity:.9;font-size:14px}
 .ai-panel textarea{width:100%;border:none;border-radius:14px;padding:12px;margin-top:12px;min-height:80px;outline:none;color:#0F1B2E}
 .table{width:100%;border-collapse:collapse;font-size:14px}
@@ -140,6 +140,38 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .lang-bar button.active{background:var(--blue);color:#fff;border-color:var(--blue)}
 .empty{text-align:center;padding:36px 16px;color:var(--muted)}
 .otp-row{display:flex;gap:8px}.otp-row input{width:52px;height:52px;text-align:center;font-size:20px;font-weight:800;border:1.5px solid var(--border);border-radius:12px;background:var(--card);color:var(--text)}
+/* KARMA SETU: grey foundation, green actions, orange accents, blue intelligence. */
+.topbar{border-top:4px solid #20764E}
+.logo{letter-spacing:.035em;font-size:19px;white-space:nowrap}
+.logo-mark{font-size:13px;letter-spacing:-.04em;box-shadow:inset 0 -3px 0 #D96820}
+.logo span em{color:var(--green)}
+.btn-primary,.chip.active,.sidebar button.active,.lang-bar button.active{background:#20764E;color:#fff;border-color:#20764E}
+.btn-primary:hover{background:#185B3C}
+.btn-green{background:#20764E;color:#fff}
+.nav-links button.active{background:color-mix(in srgb,var(--green) 10%,var(--card));color:var(--green)}
+.hero{position:relative}
+.hero h1{margin-top:18px}
+.hero-card{border-top:4px solid #245FC5;box-shadow:0 20px 55px rgba(41,47,53,.07)}
+.hero .stat:nth-child(1) b{color:var(--green)}
+.hero .stat:nth-child(2) b{color:var(--orange)}
+.hero .stat:nth-child(3) b{color:var(--blue)}
+.search-box{box-shadow:0 8px 30px rgba(41,47,53,.07)}
+.chip:last-child{color:var(--orange);border-color:color-mix(in srgb,var(--orange) 40%,var(--border))}
+.chip:last-child.active{background:#A6440E;color:#fff}
+.card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(41,47,53,.08)}
+.tag.urgent{background:#FFF0E5;color:#A6440E}
+.tag.green,.pill.green,.pipe-step.done{background:#EAF5EE;color:#20613F}
+.pill.amber{background:#FFF0E5;color:#A6440E}
+.kpi{border-top:3px solid #245FC5}
+.kpi:nth-child(3n+1){border-top-color:#20764E}
+.kpi:nth-child(3n+2){border-top-color:#D96820}
+.ai-panel{border-top:4px solid #D96820}
+.footer{background:#292F35;border-top:4px solid #D96820}
+.footer .logo span em{color:#8FD4AE}
+[data-theme="dark"] .footer{background:#151A1D}
+[data-theme="dark"] .tag.green,[data-theme="dark"] .pill.green,[data-theme="dark"] .pipe-step.done{background:#203E30;color:#99E0B9}
+[data-theme="dark"] .tag.urgent,[data-theme="dark"] .pill.amber{background:#4C3226;color:#FFBA8F}
+button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -147,7 +179,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 <!-- TOPBAR -->
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="logo" href="#" onclick="goLanding();return false"><span class="logo-mark">W</span><span>WorkConnect <em>AI</em></span></a>
+    <a class="logo" href="#" onclick="goLanding();return false"><span class="logo-mark">KS</span><span>KARMA <em>SETU</em></span></a>
     <nav class="nav-links" id="topNav">
       <button class="active" onclick="showLandingSection('jobs')">Find Jobs</button>
       <button onclick="showLandingSection('how')">How it Works</button>
@@ -166,7 +198,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
       </div>
       <div id="userArea" style="display:none;align-items:center;gap:10px">
         <div style="text-align:right;line-height:1.2"><b id="userNameTop" style="font-size:14px"></b><div id="userRoleTop" style="font-size:12px;color:var(--muted)"></div></div>
-        <div class="avatar" id="userAvatarTop" style="background:linear-gradient(135deg,#0B5FFF,#00B4DB);width:38px;height:38px;font-size:14px">R</div>
+        <div class="avatar" id="userAvatarTop" style="background:linear-gradient(135deg,#20764E,#245FC5);width:38px;height:38px;font-size:14px">R</div>
         <button class="btn btn-outline btn-sm" onclick="logout()">Logout</button>
       </div>
     </div>
@@ -179,7 +211,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
     <div>
       <div style="display:inline-flex;gap:8px;align-items:center;background:var(--blue-light);color:var(--blue);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:700">● AI-Powered • Hyperlocal • Multilingual <span style="background:var(--blue);color:#fff;padding:2px 8px;border-radius:99px;font-size:11px">NEW</span></div>
       <h1 data-i18n="heroTitle">Find work that <span>fits you.</span><br>Hire workers in hours.</h1>
-      <p data-i18n="heroSub">WorkConnect AI matches daily-wage workers, skilled professionals and businesses across India — by skills, location, salary and availability. No middlemen. No hidden fees.</p>
+      <p data-i18n="heroSub">KARMA SETU matches daily-wage workers, skilled professionals and businesses across India — by skills, location, salary and availability. No middlemen. No hidden fees.</p>
       <div class="search-box">
         <span style="padding:10px 0 10px 12px">🔍</span>
         <input id="heroSearch" placeholder="Search jobs, skills, companies... e.g. Electrician in Guntur" onkeyup="if(event.key==='Enter')doSearch()">
@@ -231,7 +263,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
   </section>
 
   <section class="section" id="how" style="padding-top:8px">
-    <div class="section-head"><div><h2>How WorkConnect AI Works</h2><p>From job posted to joined — transparent at every step</p></div></div>
+    <div class="section-head"><div><h2>How KARMA SETU Works</h2><p>From job posted to joined — transparent at every step</p></div></div>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
       <div class="card"><div style="font-size:28px">📋</div><h3>1. Post or Apply</h3><p style="color:var(--muted);font-size:14px">Employers post requirements in simple language. Workers apply in 2 minutes — even without a resume.</p></div>
       <div class="card"><div style="font-size:28px">🤖</div><h3>2. AI Matches</h3><p style="color:var(--muted);font-size:14px">Our AI scores compatibility by skills, experience, distance, salary & availability — with clear reasons.</p></div>
@@ -267,12 +299,12 @@ input,select,textarea{font-family:inherit;font-size:15px}
 
   <footer class="footer">
     <div class="footer-inner">
-      <div><div class="logo" style="color:#fff"><span class="logo-mark">W</span><span>WorkConnect <em>AI</em></span></div><p style="font-size:14px;margin-top:10px;opacity:.8">India's AI-powered recruitment marketplace for organized & unorganized sectors. Accessible, affordable, transparent.</p><div class="lang-bar" style="margin-top:12px"><button class="active">EN</button><button>हिन्दी</button><button>తెలుగు</button><button>ಕನ್ನಡ</button><button>தமிழ்</button><button>मराठी</button></div></div>
+      <div><div class="logo" style="color:#fff"><span class="logo-mark">KS</span><span>KARMA <em>SETU</em></span></div><p style="font-size:14px;margin-top:10px;opacity:.8">India's AI-powered recruitment marketplace for organized & unorganized sectors. Accessible, affordable, transparent.</p><div class="lang-bar" style="margin-top:12px"><button class="active">EN</button><button>हिन्दी</button><button>తెలుగు</button><button>ಕನ್ನಡ</button><button>தமிழ்</button><button>मराठी</button></div></div>
       <div><b>For Workers</b><a href="#" onclick="openAuth('register','worker');return false">Register Free</a><a href="#jobsSec">Browse Jobs</a><a href="#" onclick="openAi();return false">AI Assistant</a><a href="#">Voice Search</a></div>
       <div><b>For Employers</b><a href="#" onclick="openAuth('register','employer');return false">Post a Job</a><a href="#">Urgent Hiring</a><a href="#">Pricing</a><a href="#">Enterprise</a></div>
       <div><b>Trust & Safety</b><a href="#">Verification</a><a href="#">Report a Job</a><a href="#">Privacy</a><a href="#">Labour Compliance</a></div>
     </div>
-    <div style="text-align:center;padding:14px;font-size:13px;opacity:.7;border-top:1px solid rgba(255,255,255,.1)">© 2026 WorkConnect AI • Made in India • Demo MVP — Connect Supabase & Maps for production</div>
+    <div style="text-align:center;padding:14px;font-size:13px;opacity:.7;border-top:1px solid rgba(255,255,255,.1)">© 2026 KARMA SETU • Made in India • Demo MVP — Connect Supabase & Maps for production</div>
   </footer>
 </div>
 
@@ -280,7 +312,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 <div class="app-shell" id="appShell">
   <aside class="sidebar">
     <div style="display:flex;gap:10px;align-items:center;padding:6px 6px 14px;border-bottom:1px solid var(--border);margin-bottom:12px">
-      <div class="avatar" id="sideAvatar" style="background:linear-gradient(135deg,#0B5FFF,#00B4DB)">R</div>
+      <div class="avatar" id="sideAvatar" style="background:linear-gradient(135deg,#20764E,#245FC5)">R</div>
       <div><b id="sideName" style="font-size:14px"></b><div id="sideRole" style="font-size:12px;color:var(--muted)"></div></div>
     </div>
     <div id="sideMenu"></div>
@@ -368,7 +400,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
       <h2 style="font-size:24px;margin-bottom:14px">Profile & Settings</h2>
       <div class="grid" style="grid-template-columns:1fr 1fr">
         <div class="card">
-          <div style="display:flex;gap:14px;align-items:center;margin-bottom:14px"><div class="avatar" id="profAvatar" style="width:64px;height:64px;font-size:22px;background:linear-gradient(135deg,#0B5FFF,#00B4DB)">R</div><div><b id="profName" style="font-size:18px"></b><div id="profMeta" style="color:var(--muted);font-size:13px"></div><span class="pill green" style="margin-top:4px;display:inline-block">✓ Verified</span></div></div>
+          <div style="display:flex;gap:14px;align-items:center;margin-bottom:14px"><div class="avatar" id="profAvatar" style="width:64px;height:64px;font-size:22px;background:linear-gradient(135deg,#20764E,#245FC5)">R</div><div><b id="profName" style="font-size:18px"></b><div id="profMeta" style="color:var(--muted);font-size:13px"></div><span class="pill green" style="margin-top:4px;display:inline-block">✓ Verified</span></div></div>
           <div class="form-grid">
             <div class="field"><label>Full Name</label><input id="p_name"></div>
             <div class="field"><label>Phone</label><input id="p_phone"></div>
@@ -428,7 +460,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 <div class="modal-back" id="authModal">
   <div class="modal">
     <button class="close-x" onclick="closeModal('authModal')">✕</button>
-    <h2 id="authTitle">Welcome to WorkConnect AI</h2><p class="sub" id="authSub">Login or create your account to continue</p>
+    <h2 id="authTitle">Welcome to KARMA SETU</h2><p class="sub" id="authSub">Login or create your account to continue</p>
     <div style="display:flex;gap:8px;margin-bottom:16px">
       <button class="btn btn-primary" style="flex:1;justify-content:center" id="tabLogin" onclick="authTab('login')">Login</button>
       <button class="btn btn-outline" style="flex:1;justify-content:center" id="tabRegister" onclick="authTab('register')">Register</button>
@@ -451,9 +483,9 @@ input,select,textarea{font-family:inherit;font-size:15px}
       <button class="btn btn-outline" style="width:100%;justify-content:center;margin-top:8px" onclick="googleLogin()"><span style="font-weight:800">G</span> Continue with Google</button>
       <div style="background:var(--bg);border-radius:12px;padding:12px;margin-top:14px;font-size:13px">
         <b>Demo Accounts (click to autofill):</b><br>
-        <a href="#" onclick="fillDemo('worker');return false" style="color:var(--blue);font-weight:700">Worker: worker@demo.com / worker123</a><br>
-        <a href="#" onclick="fillDemo('employer');return false" style="color:var(--blue);font-weight:700">Employer: employer@demo.com / employer123</a><br>
-        <a href="#" onclick="fillDemo('admin');return false" style="color:var(--blue);font-weight:700">Admin: admin@demo.com / admin123</a>
+        <a href="#" onclick="fillDemo('worker');return false" style="color:var(--blue);font-weight:700">Worker: <span class="__cf_email__" data-cfemail="30475f425b55427054555d5f1e535f5d">[email&#160;protected]</span> / worker123</a><br>
+        <a href="#" onclick="fillDemo('employer');return false" style="color:var(--blue);font-weight:700">Employer: <span class="__cf_email__" data-cfemail="fa9f978a9695839f88ba9e9f9795d4999597">[email&#160;protected]</span> / employer123</a><br>
+        <a href="#" onclick="fillDemo('admin');return false" style="color:var(--blue);font-weight:700">Admin: <span class="__cf_email__" data-cfemail="09686d646067496d6c6466276a6664">[email&#160;protected]</span> / admin123</a>
       </div>
     </div>
   </div>
@@ -478,7 +510,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 
 <div class="toast" id="toast"></div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // ============ DATA (Demo DB — replace with Supabase in production) ============
 const DB_KEY='wc_db_v2';
 let db;
@@ -533,12 +565,12 @@ const PIPELINE=['Applied','Under Review','Shortlisted','Interview','Offer','Acce
 
 // ============ I18N ============
 const I18N={
-  en:{heroTitle:'Find work that <span>fits you.</span><br>Hire workers in hours.',heroSub:'WorkConnect AI matches daily-wage workers, skilled professionals and businesses across India — by skills, location, salary and availability. No middlemen. No hidden fees.',searchBtn:'Search Jobs',featured:'Featured Jobs Near You'},
-  hi:{heroTitle:'ऐसा काम खोजें जो <span>आपके लिए हो।</span><br>घंटों में कामगार नियुक्त करें।',heroSub:'WorkConnect AI दैनिक मजदूरों, कुशल पेशेवरों और व्यवसायों को कौशल, स्थान, वेतन और उपलब्धता के आधार पर मिलाता है। कोई बिचौलिया नहीं। कोई छिपी फीस नहीं।',searchBtn:'नौकरी खोजें',featured:'आपके पास की नौकरियाँ'},
-  te:{heroTitle:'మీకు <span>సరిపోయే పని</span> కనుగొనండి.<br>గంటల్లో కార్మికులను నియమించండి.',heroSub:'WorkConnect AI నైపుణ్యాలు, స్థలం, జీతం మరియు లభ్యత ఆధారంగా కార్మికులు మరియు వ్యాపారాలను కలుపుతుంది. మధ్యవర్తులు లేరు. దాచిన రుసుములు లేవు.',searchBtn:'ఉద్యోగాలు వెతకండి',featured:'మీ సమీపంలోని ఉద్యోగాలు'},
-  kn:{heroTitle:'ನಿಮಗೆ <span>ಸರಿಹೊಂದುವ ಕೆಲಸ</span> ಹುಡುಕಿ.<br>ಗಂಟೆಗಳಲ್ಲಿ ಕಾರ್ಮಿಕರನ್ನು ನೇಮಿಸಿ.',heroSub:'WorkConnect AI ಕೌಶಲ್ಯ, ಸ್ಥಳ, ವೇತನ ಮತ್ತು ಲಭ್ಯತೆಯ ಆಧಾರದ ಮೇಲೆ ಕಾರ್ಮಿಕರು ಮತ್ತು ವ್ಯವಹಾರಗಳನ್ನು ಹೊಂದಿಸುತ್ತದೆ. ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲ. ಗುಪ್ತ ಶುಲ್ಕಗಳಿಲ್ಲ.',searchBtn:'ಕೆಲಸ ಹುಡುಕಿ',featured:'ನಿಮ್ಮ ಸಮೀಪದ ಕೆಲಸಗಳು'},
-  ta:{heroTitle:'உங்களுக்கு <span>பொருத்தமான வேலை</span> கண்டறியுங்கள்.<br>மணி நேரத்தில் தொழிலாளர்களை நியமியுங்கள்.',heroSub:'WorkConnect AI திறன், இடம், சம்பளம் மற்றும் கிடைக்கும் தன்மையின் அடிப்படையில் தொழிலாளர்களையும் வணிகங்களையும் பொருத்துகிறது. இடைத்தரகர்கள் இல்லை. மறைந்த கட்டணங்கள் இல்லை.',searchBtn:'வேலைகளைத் தேடு',featured:'உங்கள் அருகிலுள்ள வேலைகள்'},
-  mr:{heroTitle:'तुमच्यासाठी <span>योग्य काम</span> शोधा.<br>तासाभरात कामगार नेमा.',heroSub:'WorkConnect AI कौशल्ये, स्थान, पगार आणि उपलब्धता यावर आधारित कामगार आणि व्यवसायांना जोडते. मध्यस्थ नाहीत. छुपे शुल्क नाहीत.',searchBtn:'नोकऱ्या शोधा',featured:'तुमच्या जवळच्या नोकऱ्या'}
+  en:{heroTitle:'Find work that <span>fits you.</span><br>Hire workers in hours.',heroSub:'KARMA SETU matches daily-wage workers, skilled professionals and businesses across India — by skills, location, salary and availability. No middlemen. No hidden fees.',searchBtn:'Search Jobs',featured:'Featured Jobs Near You'},
+  hi:{heroTitle:'ऐसा काम खोजें जो <span>आपके लिए हो।</span><br>घंटों में कामगार नियुक्त करें।',heroSub:'KARMA SETU दैनिक मजदूरों, कुशल पेशेवरों और व्यवसायों को कौशल, स्थान, वेतन और उपलब्धता के आधार पर मिलाता है। कोई बिचौलिया नहीं। कोई छिपी फीस नहीं।',searchBtn:'नौकरी खोजें',featured:'आपके पास की नौकरियाँ'},
+  te:{heroTitle:'మీకు <span>సరిపోయే పని</span> కనుగొనండి.<br>గంటల్లో కార్మికులను నియమించండి.',heroSub:'KARMA SETU నైపుణ్యాలు, స్థలం, జీతం మరియు లభ్యత ఆధారంగా కార్మికులు మరియు వ్యాపారాలను కలుపుతుంది. మధ్యవర్తులు లేరు. దాచిన రుసుములు లేవు.',searchBtn:'ఉద్యోగాలు వెతకండి',featured:'మీ సమీపంలోని ఉద్యోగాలు'},
+  kn:{heroTitle:'ನಿಮಗೆ <span>ಸರಿಹೊಂದುವ ಕೆಲಸ</span> ಹುಡುಕಿ.<br>ಗಂಟೆಗಳಲ್ಲಿ ಕಾರ್ಮಿಕರನ್ನು ನೇಮಿಸಿ.',heroSub:'KARMA SETU ಕೌಶಲ್ಯ, ಸ್ಥಳ, ವೇತನ ಮತ್ತು ಲಭ್ಯತೆಯ ಆಧಾರದ ಮೇಲೆ ಕಾರ್ಮಿಕರು ಮತ್ತು ವ್ಯವಹಾರಗಳನ್ನು ಹೊಂದಿಸುತ್ತದೆ. ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲ. ಗುಪ್ತ ಶುಲ್ಕಗಳಿಲ್ಲ.',searchBtn:'ಕೆಲಸ ಹುಡುಕಿ',featured:'ನಿಮ್ಮ ಸಮೀಪದ ಕೆಲಸಗಳು'},
+  ta:{heroTitle:'உங்களுக்கு <span>பொருத்தமான வேலை</span> கண்டறியுங்கள்.<br>மணி நேரத்தில் தொழிலாளர்களை நியமியுங்கள்.',heroSub:'KARMA SETU திறன், இடம், சம்பளம் மற்றும் கிடைக்கும் தன்மையின் அடிப்படையில் தொழிலாளர்களையும் வணிகங்களையும் பொருத்துகிறது. இடைத்தரகர்கள் இல்லை. மறைந்த கட்டணங்கள் இல்லை.',searchBtn:'வேலைகளைத் தேடு',featured:'உங்கள் அருகிலுள்ள வேலைகள்'},
+  mr:{heroTitle:'तुमच्यासाठी <span>योग्य काम</span> शोधा.<br>तासाभरात कामगार नेमा.',heroSub:'KARMA SETU कौशल्ये, स्थान, पगार आणि उपलब्धता यावर आधारित कामगार आणि व्यवसायांना जोडते. मध्यस्थ नाहीत. छुपे शुल्क नाहीत.',searchBtn:'नोकऱ्या शोधा',featured:'तुमच्या जवळच्या नोकऱ्या'}
 };
 function setLang(l){ const d=I18N[l]||I18N.en; document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n; if(d[k]) el.innerHTML=d[k]}); $('langSel').value=l; const pl=$('profLang'); if(pl) pl.value=l; toast('Language updated ✓'); }
 
@@ -566,7 +598,7 @@ function jobCard(j, compact){
   const s=scoreForCurrentUser(j);
   return `<div class="card">
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
-      <div style="display:flex;gap:10px;align-items:center"><div class="avatar" style="background:${j.urgent?'linear-gradient(135deg,#EF4444,#F59E0B)':'linear-gradient(135deg,#0B5FFF,#00B4DB)'}">${j.company[0]}</div><div><b style="font-size:14px">${j.company}</b><div style="font-size:12px;color:var(--muted)">${j.verified?'✓ Verified Employer':''} • ${j.posted}</div></div></div>
+      <div style="display:flex;gap:10px;align-items:center"><div class="avatar" style="background:${j.urgent?'linear-gradient(135deg,#EF4444,#F59E0B)':'linear-gradient(135deg,#20764E,#245FC5)'}">${j.company[0]}</div><div><b style="font-size:14px">${j.company}</b><div style="font-size:12px;color:var(--muted)">${j.verified?'✓ Verified Employer':''} • ${j.posted}</div></div></div>
       ${j.urgent?'<span class="tag urgent">🚨 URGENT</span>': j.featured?'<span class="tag">⭐ Featured</span>':''}
     </div>
     <h3>${j.title}</h3>
@@ -599,7 +631,7 @@ function renderJobs(){
 }
 function renderHeroMatches(){
   const top=[...db.jobs].sort((a,b)=>scoreForCurrentUser(b).total-scoreForCurrentUser(a).total).slice(0,3);
-  $('heroMatches').innerHTML=top.map(j=>{const s=scoreForCurrentUser(j);return `<div class="match-row"><div class="avatar" style="background:linear-gradient(135deg,#0B5FFF,#00B4DB)">${j.company[0]}</div><div style="min-width:0"><b style="font-size:14px">${j.title}</b><div style="font-size:12px;color:var(--muted)">${j.company} • ${j.city} • ${fmtSalary(j)}</div></div><div class="score"><b>${s.total}%</b><div class="progress"><i style="width:${s.total}%"></i></div></div></div>`}).join('');
+  $('heroMatches').innerHTML=top.map(j=>{const s=scoreForCurrentUser(j);return `<div class="match-row"><div class="avatar" style="background:linear-gradient(135deg,#20764E,#245FC5)">${j.company[0]}</div><div style="min-width:0"><b style="font-size:14px">${j.title}</b><div style="font-size:12px;color:var(--muted)">${j.company} • ${j.city} • ${fmtSalary(j)}</div></div><div class="score"><b>${s.total}%</b><div class="progress"><i style="width:${s.total}%"></i></div></div></div>`}).join('');
 }
 function renderMap(){
   const r=parseInt($('radiusRange').value||25);
@@ -629,7 +661,7 @@ function openJob(id){
   const j=db.jobs.find(x=>x.id===id); if(!j) return;
   const s=scoreForCurrentUser(j);
   $('jobDetail').innerHTML=`
-    <div style="display:flex;gap:12px;align-items:center"><div class="avatar" style="width:56px;height:56px;font-size:20px;background:linear-gradient(135deg,#0B5FFF,#00B4DB)">${j.company[0]}</div><div><h2 style="margin:0">${j.title}</h2><div style="color:var(--muted);font-size:14px">${j.company} • ✓ Verified • ${j.posted}</div></div></div>
+    <div style="display:flex;gap:12px;align-items:center"><div class="avatar" style="width:56px;height:56px;font-size:20px;background:linear-gradient(135deg,#20764E,#245FC5)">${j.company[0]}</div><div><h2 style="margin:0">${j.title}</h2><div style="color:var(--muted);font-size:14px">${j.company} • ✓ Verified • ${j.posted}</div></div></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0">
       <div class="kpi"><b style="font-size:18px">${fmtSalary(j)}</b><span>Salary</span></div>
       <div class="kpi"><b style="font-size:18px">${j.dist} km</b><span>Distance</span></div>
